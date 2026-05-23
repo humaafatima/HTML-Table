@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        h1 { text-align: center; color: darkred; ; padding: 30px;}
+        .table {
+            border: solid;
+            border-color: darkred;
+            border-style: dashed;
+            width: 20px;
+            padding: 10px;
+            tr, td {
+        border: 1px solid darkred;  
+        padding: 10px;               
+        text-align: center;
+        font-weight: bold;
+        color: darkred;
+    }
+    }
+    .menu-heading{
+        padding: 40px;               
+        text-align: center;
+        font-weight: bold;
+        color: black;
+        
+    }
+    </style>
+</head>
+<h1>Food Delight</h1>
+
+<body>
+    <table class="table" id="table">
+       
+            <tr>
+                <td colspan="5" class="menu-heading" id="menu-heading"> <b> Food Delight Menu </b> </td>
+               </tr>
+            
+              
+                <tr>
+                    <td>Food Name  </td> 
+             <td>Food Image  </td> 
+        <td>Price  </td>
+        <td>Ingreidents  </td> 
+        <td>Order Link</td>
+                </tr>
+                <tr>
+                    <td>pasta</td>
+                    <td>
+                        <img src="/images/pasta.jpg" alt="pasta" width="200" height="200"> 
+                    </td>
+                    <td>Rs450</td>
+                    <td>semolina flour, eggs, chicken chunks</td>
+           <td><a href="/Order/order.html">Order Now</a></td>
+             
+  </tr>
+                <tr>
+                    <td>Burger</td>
+                    <td>
+                        <img src="/images/burger.jpg" alt="burger" width="200" height="200"> 
+                    </td>
+                    <td>Rs480</td>
+                    <td>beef, salad leaf, onion</td>
+                    <td><a href="/Order/order.html">Order Now</a></td>
+
+                </tr>
+                 <tr>
+                    <td>Pizza</td>
+                    <td>
+                        <img src="/images/pizza.jpg" alt="pizza" width="200" height="200"> 
+                    </td>
+                    <td>Rs700</td>
+                    <td>chicken chunks, onion, olives, jalapeno, green pappers</td>
+                  <td><a href="/Order/order.html">Order Now</a></td>
+
+                </tr>
+           
+         <tr>
+                    <td>Shawarmas</td>
+                    <td>
+                        <img src="/images/shwarma.jpg" alt="shwarma" width="200" height="200"> 
+                    </td>
+                    <td>Rs700</td>
+                    <td>chicken chunks, onion, olives, jalapeno, green pappers</td>
+                    <td><a href="/Order/order.html">Order Now</a></td>
+
+                </tr>
+    </table>
+</body>
+</html>
